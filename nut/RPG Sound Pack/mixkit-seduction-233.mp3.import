@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d3om1w8o1ybkr"
+path="res://.godot/imported/mixkit-seduction-233.mp3-4b14f87d2d585cd3f9a913c94df6486d.mp3str"
+
+[deps]
+
+source_file="res://nut/RPG Sound Pack/mixkit-seduction-233.mp3"
+dest_files=["res://.godot/imported/mixkit-seduction-233.mp3-4b14f87d2d585cd3f9a913c94df6486d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

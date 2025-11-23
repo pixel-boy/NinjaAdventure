@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dm4mnybobvs55"
+path="res://.godot/imported/mixkit-impact-of-a-strong-punch-2155.mp3-0a1dc4b233a2b92f5feca62ef305e395.mp3str"
+
+[deps]
+
+source_file="res://nut/RPG Sound Pack/mixkit-impact-of-a-strong-punch-2155.mp3"
+dest_files=["res://.godot/imported/mixkit-impact-of-a-strong-punch-2155.mp3-0a1dc4b233a2b92f5feca62ef305e395.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d4keya5l6a3xx"
+path="res://.godot/imported/mixkit-silent-descent-614.mp3-92d153833e7ab8f44a6faa69336409e0.mp3str"
+
+[deps]
+
+source_file="res://nut/RPG Sound Pack/mixkit-silent-descent-614.mp3"
+dest_files=["res://.godot/imported/mixkit-silent-descent-614.mp3-92d153833e7ab8f44a6faa69336409e0.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

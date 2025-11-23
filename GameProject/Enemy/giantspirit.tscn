@@ -1,0 +1,123 @@
+[gd_scene load_steps=15 format=3 uid="uid://btpbkwyh7qrky"]
+
+[ext_resource type="Texture2D" uid="uid://b780hlt331ykr" path="res://jame/dataJamie/enemy-20250827T044829Z-1-001/enemy/GiantSpirit/Hit.png" id="1_7haws"]
+[ext_resource type="Script" uid="uid://yon8vtloppfe" path="res://GameProject/Enemy/giantspirit.gd" id="1_e7k8r"]
+[ext_resource type="Texture2D" uid="uid://dlyqhm8x8ue51" path="res://jame/dataJamie/enemy-20250827T044829Z-1-001/enemy/GiantSpirit/Idle.png" id="2_m6e0p"]
+[ext_resource type="AudioStream" uid="uid://crx8px4m2lca" path="res://nut/RPG Sound Pack/NPC/shade/shade15.wav" id="4_yh6dt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_001ot"]
+atlas = ExtResource("1_7haws")
+region = Rect2(0, 0, 50, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dt6gy"]
+atlas = ExtResource("1_7haws")
+region = Rect2(50, 0, 50, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_thl1v"]
+atlas = ExtResource("1_7haws")
+region = Rect2(100, 0, 50, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m2gns"]
+atlas = ExtResource("2_m6e0p")
+region = Rect2(0, 0, 50, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p2rau"]
+atlas = ExtResource("2_m6e0p")
+region = Rect2(50, 0, 50, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3tq4d"]
+atlas = ExtResource("2_m6e0p")
+region = Rect2(100, 0, 50, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hc80e"]
+atlas = ExtResource("2_m6e0p")
+region = Rect2(150, 0, 50, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vy6km"]
+atlas = ExtResource("2_m6e0p")
+region = Rect2(200, 0, 50, 50)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0oxxk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_001ot")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dt6gy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_thl1v")
+}],
+"loop": true,
+"name": &"hit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m2gns")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p2rau")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3tq4d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hc80e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vy6km")
+}],
+"loop": true,
+"name": &"idel",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m2gns")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p2rau")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3tq4d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hc80e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vy6km")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fg82u"]
+radius = 16.0
+height = 34.0
+
+[node name="giantspirit" type="CharacterBody2D"]
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("1_e7k8r")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_0oxxk")
+animation = &"walk"
+
+[node name="DamageZone" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DamageZone"]
+position = Vector2(-1, 5)
+shape = SubResource("CapsuleShape2D_fg82u")
+
+[node name="scream" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_yh6dt")
+volume_db = -21.31
+pitch_scale = 0.35
+
+[connection signal="area_entered" from="DamageZone" to="." method="_on_damage_zone_area_entered"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://i8tas3hln60c"
+path="res://.godot/imported/mixkit-percussions-03-735.mp3-930190034e5cb6a6ab500e4b6f5c95f4.mp3str"
+
+[deps]
+
+source_file="res://nut/RPG Sound Pack/mixkit-percussions-03-735.mp3"
+dest_files=["res://.godot/imported/mixkit-percussions-03-735.mp3-930190034e5cb6a6ab500e4b6f5c95f4.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4
