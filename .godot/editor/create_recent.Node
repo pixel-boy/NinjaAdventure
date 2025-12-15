@@ -1,0 +1,14 @@
+CollisionShape2D
+AnimatedSprite2D
+CharacterBody2D
+VisibleOnScreenNotifier2D
+ColorRect
+ProgressBar
+CheckBox
+VScrollBar
+HScrollBar
+VSlider
+HSlider
+PanelContainer
+LineEdit
+TextEdit
